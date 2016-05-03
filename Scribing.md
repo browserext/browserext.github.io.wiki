@@ -1,3 +1,5 @@
+# Scribing & taking minutes
+
 We don't always have meetings, but when we do, we need to publish minutes of what was discussed.
 
 Here's how to do so easily with help from a few w3c tools:
