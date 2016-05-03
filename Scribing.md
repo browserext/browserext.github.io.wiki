@@ -23,7 +23,7 @@ Here's how to do so easily with help from a few w3c tools:
   * Make gitup issues for every resolution in the log (because of the [decision policy](https://browserext.github.io/charter/#decision-policy))
   * Optional: cleanup / manually do a better job of formatting the minutes than RRSAgent did
   * Commit the minutes to https://github.com/browserext/browserext.github.io/ under minutes/YYYY-MM-DD.html
-  * Send a link to the minutes to public-browserext@w3.org with "Minutes for the YYYY-MM-DD Browserext meeting" as the title
+  * Send a link (https://browserext.github.io/minutes/YYYY-MM-DD.html) to the minutes to public-browserext@w3.org with "Minutes for the YYYY-MM-DD Browserext meeting" as the title
 
 [More info on RRSAgent](https://www.w3.org/2002/03/RRSAgent)
 
