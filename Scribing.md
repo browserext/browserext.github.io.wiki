@@ -20,10 +20,28 @@ Here's how to do so easily with help from a few w3c tools:
   * `RRSAgent, make log public`
   * `RRSAgent, draft minutes`
   * `RRSAgent, bye`
-  * Make gitup issues for every resolution in the log (because of the [decision policy](https://browserext.github.io/charter/#decision-policy))
-  * Optional: cleanup / manually do a better job of formatting the minutes than RRSAgent did
-  * Commit the minutes to https://github.com/browserext/browserext.github.io/ under minutes/YYYY-MM-DD.html
-  * Send a link (https://browserext.github.io/minutes/YYYY-MM-DD.html) to the minutes to public-browserext@w3.org with "Minutes for the YYYY-MM-DD Browserext meeting" as the title
+  * Make gitup issues (or add a comment in existing issues) for every resolution and action in the log (because of the [decision policy](https://browserext.github.io/charter/#decision-policy)). Include the following statement:
+> **This is a tentative resolution of the CG. If no dissenting opinion is expressed here within 10 days, this will be considered the consensus of the CG. Work on this item may begin before the 10 days are elapsed, but any such work will be rescinded if the eventual consensus disagrees with this tentative resolution.**
+
+  * Use [minutes_cleaner.rb](https://github.com/browserext/browserext.github.io/blob/master/scripts/minutes_cleaner.rb) to process the minutes: `scripts/minutes_cleaner.rb <url_provided_by_RRSAgent> minutes/YYYY-MM-DD.md`
+  * Clean up the minutes, and link Resolutions and Actions to the relevant github issues.
+  * Commit the minutes to https://github.com/browserext/browserext.github.io/ under minutes/YYYY-MM-DD.md
+  * Send a mail based on the following template to public-browserext@w3.org:
+
+> Subject: Minutes of the [YYYY-MM-DD] [teleconf / face to face meeting]
+>
+> Minutes of the [YYYY-MM-DD] [teleconf / face to face meeting] are available here:
+>
+> http://browserext.github.io/minutes/[YYYY-MM-DD].html
+>
+> If you wish to correct the minutes, please submit a pull request on the CG's github repository:
+> https://github.com/browserext/browserext.github.io
+>
+> Resolutions taken during teleconfs or face to face meeting are tentative, and have a github issue associated with them. You can find these issues by following the links from the minutes. Comments in these issues are welcome. Resolutions will be considered to be the consensus of the Community Group unless dissenting opinions are expressed within 10 days.
+>
+> Work on based on tentative resolutions may begin before the 10 days are elapsed, but any such work will be rescinded if the eventual consensus disagrees with the tentative resolution.
+>
+> Best regards,
 
 [More info on RRSAgent](https://www.w3.org/2002/03/RRSAgent)
 
