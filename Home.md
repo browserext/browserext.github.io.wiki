@@ -7,3 +7,5 @@ A few useful links:
 * [The main spec](https://browserext.github.io/browserext/)
 
 * [[How to scribe meetings|scribing]]
+
+* [[How to edit a spec|editing]]
