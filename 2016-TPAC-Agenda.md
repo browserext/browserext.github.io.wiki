@@ -21,7 +21,7 @@ If you plan to attend, please add your name below (by alphabetic order of first 
 
 ## Regrets
 
-People who would like to attend up cannot can list themselves here:
+People who would like to attend up cannot can list themselves here(by alphabetic order of first name):
 
 * Lorem
 * Ipsum
