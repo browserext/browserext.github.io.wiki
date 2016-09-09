@@ -6,7 +6,6 @@ The meeting will happen on Thursday 22 September, from 10:30 to 12:30, in room 1
 
 ## Proposed Agenda Items
 
-* Lorem
 * API
 * Manifest format
 * Testing with WebDriver
