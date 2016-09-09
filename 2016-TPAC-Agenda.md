@@ -9,6 +9,7 @@ The meeting will happen on Thursday 22 September, from 10:30 to 12:30, in room 1
 * API
 * Manifest format
 * Testing with WebDriver
+* Promises in async methods
 
 ## Attendees
 
