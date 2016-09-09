@@ -18,3 +18,10 @@ If you plan to attend, please add your name below (by alphabetic order of first 
 * Florian Rivoal
 * Kris Maglione
 * Mike Pietraszak
+
+## Regrets
+
+People who would like to attend up cannot can list themselves here:
+
+* Lorem
+* Ipsum
