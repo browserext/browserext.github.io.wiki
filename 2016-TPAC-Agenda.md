@@ -8,3 +8,9 @@ The meeting will happen on Thursday 22 September, from 10:30 to 12:30, in room 1
 
 * Lorem
 * Ipsum
+
+## Attendees
+
+If you plan to attend, please add your name below (by alphabetic order of first name:
+
+* Florian Rivoal
