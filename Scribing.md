@@ -8,7 +8,7 @@ Here's how to do so easily with help from a few w3c tools:
 * set up the irc bot
  * invite RRSAgent to the channel `/invite RRSAgent #browserext`
  * Announce what the meeting is about: `Meeting: Browser Extension CG teleconf`
- * Announce who is going to scribe `Scribenick: <nick>`
+ * Announce who is going to scribe `ScribeNick: <nick>`
  * Announce who is charing the meeting `Chair: <name>`
  * Point to the agenda `Agenda: <URI>`
 * the scribe can scribe...
