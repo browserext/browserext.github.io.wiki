@@ -1,0 +1,10 @@
+# BrowserExt CG meeting at 2016 TPAC
+
+[TPAC](https://www.w3.org/2016/09/TPAC/)
+
+The meeting will happen on Thursday 22 September, from 10:30 to 12:30, in room 1.14 (First floor).
+
+## Proposed Agenda Items
+
+* Lorem
+* Ipsum
