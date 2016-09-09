@@ -7,11 +7,19 @@ The meeting will happen on Thursday 22 September, from 10:30 to 12:30, in room 1
 ## Proposed Agenda Items
 
 * Lorem
-* Ipsum
+* API
+* Manifest format
+* Testing with WebDriver
 
 ## Attendees
 
 If you plan to attend, please add your name below (by alphabetic order of first name:
 
 * Florian Rivoal
+## Attendees
+
+If you plan to attend, please add your name below (by alphabetic order of first name:
+
+* Florian Rivoal
 * Kris Maglione
+* Mike Pietraszak
