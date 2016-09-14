@@ -12,6 +12,7 @@ The meeting will happen on Thursday 22 September, from 10:30 to 12:30, in room 1
 * Promises in async methods
 * CG Logo: https://github.com/browserext/browserext.github.io/issues/12
 * Per-browser API support status reporting
+* Unique ID algorithm/scheme (e.g. browserext://<ID_GOES_HERE>)
 
 ## Attendees
 
