@@ -11,10 +11,11 @@ The meeting will happen on Thursday 22 September, from 10:30 to 12:30, in room 1
 	* Per-browser API support status reporting
 	* Confirm top object name ("browser") proposed on 2016/06/09 (http://browserext.github.io/minutes/2016-06-09.html)
 	* Confirm protocol name ("browserext://") proposed on 2016/06/09 (http://browserext.github.io/minutes/2016-06-09.html)
-	* Unique ID algorithm/scheme (e.g. browserext://<ID_GOES_HERE>)
-	* Status and next steps for Native Messaging https://browserext.github.io/native-messaging/ * Manifest format
-* Testing with WebDriver
+	* Unique ID algorithm/scheme (e.g. browserext://&lt;ID_GOES_HERE&gt;)
+	* Status and next steps for Native Messaging https://browserext.github.io/native-messaging/ 
+* Manifest format
 * CG Logo: https://github.com/browserext/browserext.github.io/issues/12
+* Testing with WebDriver
 
 ## Attendees
 
