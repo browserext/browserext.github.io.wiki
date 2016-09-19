@@ -13,6 +13,8 @@ The meeting will happen on Thursday 22 September, from 10:30 to 12:30, in room 1
 * CG Logo: https://github.com/browserext/browserext.github.io/issues/12
 * Per-browser API support status reporting
 * Unique ID algorithm/scheme (e.g. browserext://<ID_GOES_HERE>)
+* Confirm top object name ("browser") proposed on 2016/06/09 (http://browserext.github.io/minutes/2016-06-09.html)
+* Confirm protocol name ("browserext://") proposed on 2016/06/09 (http://browserext.github.io/minutes/2016-06-09.html)
 
 ## Attendees
 
