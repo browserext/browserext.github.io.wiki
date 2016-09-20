@@ -15,6 +15,7 @@ The meeting will happen on Thursday 22 September, from 10:30 to 12:30, in room 1
 	* Unique ID algorithm/scheme (e.g. browserext://&lt;ID_GOES_HERE&gt;)
 * Manifest format
 * CG Logo: https://github.com/browserext/browserext.github.io/issues/12
+	* https://mikepie1.github.io/browserext-1/LogoIdeas.png
 * Testing with WebDriver
 
 ## Attendees
