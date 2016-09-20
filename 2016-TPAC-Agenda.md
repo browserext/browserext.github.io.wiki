@@ -9,9 +9,9 @@ The meeting will happen on Thursday 22 September, from 10:30 to 12:30, in room 1
 * API
 	* Promises in async methods
 	* Per-browser API support reporting (<a href="https://developer.microsoft.com/en-us/microsoft-edge/platform/catalog/">example</a>)
-	* Confirm top object name ("browser") <a href="http://browserext.github.io/minutes/2016-06-09.html">proposed on 2016/06/09</a>
-	* Confirm protocol name ("browserext://") <a href="http://browserext.github.io/minutes/2016-06-09.html">proposed on 2016/06/09</a>
-	* Status and next steps for Native Messaging (<a href="https://browserext.github.io/native-messaging/ s">spec</a>)
+	* Confirm top object name <a href="http://browserext.github.io/minutes/2016-06-09.html">proposed on 2016/06/09</a> ("browser") 
+	* Confirm protocol name <a href="http://browserext.github.io/minutes/2016-06-09.html">proposed on 2016/06/09</a> ("browserext://")
+	* Status and next steps for <a href="https://browserext.github.io/native-messaging/ s">Native Messaging spec</a>
 	* Unique ID algorithm/scheme (e.g. browserext://&lt;ID_GOES_HERE&gt;)
 * Manifest format
 * CG Logo: https://github.com/browserext/browserext.github.io/issues/12
