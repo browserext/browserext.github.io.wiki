@@ -29,6 +29,8 @@ If you plan to attend, please add your name below (by alphabetic order of first 
 * Kris Maglione
 * Mike Pietraszak
 
+Also... <a href="https://www.w3.org/2002/09/wbs/35125/TPAC2016/registrants#BrowECG">Registrants List</a>
+
 ## Regrets
 
 People who would like to attend up cannot can list themselves here(by alphabetic order of first name):
