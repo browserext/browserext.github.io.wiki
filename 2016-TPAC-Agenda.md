@@ -17,6 +17,7 @@ The meeting will happen on Thursday 22 September, from 10:30 to 12:30, in room 1
 * CG Logo: https://github.com/browserext/browserext.github.io/issues/12
 	* https://mikepie1.github.io/browserext-1/LogoIdeas.png
 * Testing with WebDriver
+	* Discuss proposal and feedback from Browser Testing & Tools WG review on 2016.09.20 IRC [14:10-14:52]
 
 ## Attendees
 
