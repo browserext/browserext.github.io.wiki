@@ -21,7 +21,7 @@ The meeting will happen on Thursday 22 September, from 10:30 to 12:30, in room 1
 	* Discuss feedback/next steps from Browser Testing & Tools WG review 
 		* 2016.09.20 - See IRC notes [14:10-14:52]
 	* Review proposal https://mikepie1.github.io/browserext-1/webdriver.html#extensions 
-* Next steps if we want to form a WG
+* Next steps for this CG. Should we form a WG?
 
 ## Attendees
 
