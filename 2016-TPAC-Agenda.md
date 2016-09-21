@@ -8,7 +8,7 @@ The meeting will happen on Thursday 22 September, from 10:30 to 12:30, in room 1
 
 * API
 	* Promises in async methods
-	* Per-browser API support reporting (<a href="https://developer.microsoft.com/en-us/microsoft-edge/platform/catalog/">example</a>)
+	* Per-browser API support reporting (<a href="https://developer.microsoft.com/en-us/microsoft-edge/platform/catalog/">table/diagram example</a> | <a href="https://developer.mozilla.org/en-US/Add-ons/WebExtensions/API/browserAction#Browser_compatibility">table example</a>)
 	* Confirm top object name <a href="http://browserext.github.io/minutes/2016-06-09.html">proposed on 2016/06/09</a> ("browser") 
 	* Confirm protocol name <a href="http://browserext.github.io/minutes/2016-06-09.html">proposed on 2016/06/09</a> ("browserext://")
 	* Status and next steps for <a href="https://browserext.github.io/native-messaging/ s">Native Messaging spec</a>
@@ -21,6 +21,7 @@ The meeting will happen on Thursday 22 September, from 10:30 to 12:30, in room 1
 	* Discuss feedback/next steps from Browser Testing & Tools WG review 
 		* 2016.09.20 - See IRC notes [14:10-14:52]
 	* Review proposal https://mikepie1.github.io/browserext-1/webdriver.html#extensions 
+* Next steps if we want to form a WG
 
 ## Attendees
 
