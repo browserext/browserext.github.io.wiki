@@ -7,6 +7,7 @@ Here's how to do so easily with help from a few w3c tools:
 * connect to the #browserext channel at irc.w3.org
 * set up the irc bot
  * invite RRSAgent to the channel `/invite RRSAgent #browserext`
+ * invite Zakim to the channel `/invite Zakim #browserext`
  * Announce what the meeting is about: `Meeting: Browser Extension CG teleconf`
  * Announce who is going to scribe `ScribeNick: <nick>`
  * Announce who is charing the meeting `Chair: <name>`
