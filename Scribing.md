@@ -13,6 +13,7 @@ Here's how to do so easily with help from a few w3c tools:
  * Announce who is charing the meeting `Chair: <name>`
  * Point to the agenda `Agenda: <URI>`
 * the scribe can scribe...
+  * `TOPIC: Something to talk about`
   * `<someone's nick>: what they said`
   * `ACTION: Frank to order lunch`
   * `RESOLUTION: what we decided`
