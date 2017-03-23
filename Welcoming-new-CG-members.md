@@ -4,7 +4,7 @@ When someone new joins the group, one of the chairs should send the following me
 
 Subject: New member
 
-[name] from [Company] has just joined the Browser Extensions CG.
+[name] from [Company] has just joined the Browser Extension CG.
 
 Hi [name], and welcome.
 
