@@ -22,7 +22,7 @@ A list of the specifications being worked on can be found here:
 https://browserext.github.io/work_items/
 
 All technical discussions happen in GitHub issues of the relevant specification.
-Our public mailing-list <www-style@w3.org> can be used for high level discussions.
+Our public mailing-list <public-browserext@w3.org> can be used for high level discussions.
 Please make sure you are subscribed to that list.
 We reserve <internal-browserext@w3.org> for confidential
 or purely administrative information.
