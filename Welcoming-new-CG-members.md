@@ -1,4 +1,4 @@
-When someone new joins the group, one of the chairs should send the following message to internal-browserext@w3.org.
+When someone new joins the group, one of the chairs should send the following message to internal-browserext@w3.org, CCing the new member.
 
 ---
 
