@@ -21,7 +21,7 @@ I encourage you to read the following sections in particular:
 A list of the specifications being worked on can be found here:
 https://browserext.github.io/work_items/
 
-All technical discussions happen in GitHub issues of the relevant specifications.
+All technical discussions happen in GitHub issues of the relevant specification.
 Our public mailing-list <www-style@w3.org> can be used for high level discussions.
 Please make sure you are subscribed to that list.
 We reserve <internal-browserext@w3.org> for confidential
